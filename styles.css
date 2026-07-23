@@ -943,25 +943,86 @@ h1 em {
 }
 
 .contact-action {
-  align-self: end;
-  border-top: 1px solid rgba(241, 236, 223, 0.18);
+  align-self: center;
   margin-left: 4vw;
-  padding-top: 25px;
 }
 
-.contact-action span {
+.contact-action > span {
   color: var(--copper);
+  display: block;
   font-size: 9px;
   letter-spacing: 0.16em;
+  margin-bottom: 16px;
   text-transform: uppercase;
 }
 
-.contact-action p {
+.contact-links {
+  border-top: 1px solid rgba(241, 236, 223, 0.18);
+}
+
+.contact-link {
+  align-items: center;
+  border-bottom: 1px solid rgba(241, 236, 223, 0.18);
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 92px 1fr auto;
+  min-height: 72px;
+  padding: 10px 4px;
+  transition:
+    background 180ms ease,
+    color 180ms ease,
+    padding 180ms ease;
+}
+
+.contact-link > span:first-child {
   color: var(--sage);
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.contact-link strong {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 18px;
-  line-height: 1.5;
-  margin: 14px 0 0;
+  font-size: 17px;
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+
+.contact-link > span:last-child {
+  color: var(--copper);
+  font-size: 16px;
+}
+
+.contact-link:hover,
+.contact-link:focus-visible {
+  background: rgba(241, 236, 223, 0.06);
+  color: #fff8ee;
+  padding-left: 13px;
+  padding-right: 13px;
+}
+
+.contact-link-primary {
+  background: var(--copper);
+  border-bottom-color: transparent;
+  color: #fff8ee;
+  padding-left: 13px;
+  padding-right: 13px;
+}
+
+.contact-link-primary > span:first-child,
+.contact-link-primary > span:last-child {
+  color: #fff8ee;
+}
+
+.contact-link-primary:hover,
+.contact-link-primary:focus-visible {
+  background: var(--ivory);
+  color: var(--forest);
+}
+
+.contact-link-primary:hover > span,
+.contact-link-primary:focus-visible > span {
+  color: var(--forest);
 }
 
 footer {
@@ -1217,6 +1278,14 @@ footer > a:last-child {
 
   .contact-section {
     padding: 90px 20px;
+  }
+
+  .contact-link {
+    grid-template-columns: 78px 1fr auto;
+  }
+
+  .contact-link strong {
+    font-size: 15px;
   }
 
   footer {
