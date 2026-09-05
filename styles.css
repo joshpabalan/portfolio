@@ -557,30 +557,26 @@ h1 em {
 .project-card {
   background: var(--ivory);
   border: 1px solid var(--line);
+  color: inherit;
   display: flex;
   flex-direction: column;
   height: 100%;
   min-height: 0;
   overflow: hidden;
   position: relative;
+  text-decoration: none;
   transition:
     box-shadow 180ms ease,
     transform 180ms ease;
 }
 
 .project-card:hover,
-.project-card:focus-within {
+.project-card:focus-visible {
   box-shadow: 0 18px 42px rgba(10, 16, 40, 0.16);
   transform: translateY(-3px);
 }
 
-.project-card-link {
-  inset: 0;
-  position: absolute;
-  z-index: 3;
-}
-
-.project-card-link:focus-visible {
+.project-card:focus-visible {
   outline: 3px solid var(--grana-bright);
   outline-offset: -5px;
 }
@@ -614,7 +610,7 @@ h1 em {
 }
 
 .project-card:hover .project-card-media > img,
-.project-card:focus-within .project-card-media > img {
+.project-card:focus-visible .project-card-media > img {
   transform: scale(1.035);
 }
 
