@@ -1210,7 +1210,7 @@ h1 em {
   color: var(--blau);
   display: grid;
   gap: 16px;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: 1fr;
   min-height: 150px;
   padding: 26px;
   transition:
@@ -1221,6 +1221,11 @@ h1 em {
 .contact-email:hover,
 .contact-email:focus-visible {
   background: var(--grana);
+  color: var(--paper);
+}
+
+.contact-email:hover span,
+.contact-email:focus-visible span {
   color: var(--paper);
 }
 
@@ -1251,16 +1256,6 @@ h1 em {
   overflow-wrap: anywhere;
 }
 
-.contact-email i,
-.profile-grid i {
-  font-family: Georgia, "Times New Roman", serif;
-  font-style: normal;
-  font-size: 22px;
-  grid-column: 2;
-  grid-row: 1 / span 2;
-  justify-self: end;
-}
-
 .profile-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1271,7 +1266,7 @@ h1 em {
   border-top: 0;
   display: grid;
   gap: 16px;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: 1fr;
   min-height: 118px;
   padding: 20px;
   transition:
