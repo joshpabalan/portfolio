@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Josh Pabalan — game production, creative operations, and PMO leadership."
+      content="Josh Pabalan — game production, creative delivery, and Data & AI programs."
     />
-    <meta name="theme-color" content="#102b24" />
+    <meta name="theme-color" content="#101b3f" />
     <title>Josh Pabalan — Game Production & Creative Delivery</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./styles.css" />
@@ -122,19 +122,29 @@
           </aside>
         </div>
 
-        <div class="hero-foot">
-          <div>
-            <span>Game experience</span>
-            <strong>AAA · Indie · Co-dev</strong>
+        <div class="production-lifecycle" aria-label="Game production lifecycle">
+          <div class="production-lifecycle-heading">
+            <span>Production lifecycle</span>
+            <strong>From build to live support</strong>
           </div>
-          <div>
-            <span>Digital delivery</span>
-            <strong>Data & AI · Web apps · Mobile apps</strong>
-          </div>
-          <div>
-            <span>Leadership scope</span>
-            <strong>Projects · Programs · Portfolios</strong>
-          </div>
+          <ol>
+            <li>
+              <span aria-hidden="true">01</span>
+              <strong>Active development</strong>
+            </li>
+            <li>
+              <span aria-hidden="true">02</span>
+              <strong>Launch</strong>
+            </li>
+            <li>
+              <span aria-hidden="true">03</span>
+              <strong>Post-launch</strong>
+            </li>
+            <li>
+              <span aria-hidden="true">04</span>
+              <strong>Live ops</strong>
+            </li>
+          </ol>
         </div>
       </section>
 
@@ -144,17 +154,16 @@
           <p>Selected work</p>
         </div>
         <div class="feature-heading">
-          <p class="eyebrow">Games × digital delivery</p>
-          <h2>One delivery mindset across different kinds of complexity.</h2>
+          <p class="eyebrow">Selected game work</p>
+          <h2>Game production across teams, scales, and stages.</h2>
           <p>
-            Each card highlights the work around the work: the teams aligned,
-            dependencies managed, and delivery systems that helped ambitious
-            products move.
+            AAA asset pipelines, indie launches, cross-platform stabilization,
+            live titles, and game-adjacent web production.
           </p>
         </div>
 
         <div class="project-grid">
-          <article class="project-card project-card-forest">
+          <article class="project-card project-card-blau">
             <div class="project-card-media">
               <img
                 alt="Official Skull and Bones artwork showing three pirates and a ship at sea."
@@ -205,7 +214,7 @@
             </div>
           </article>
 
-          <article class="project-card project-card-copper">
+          <article class="project-card project-card-grana">
             <div class="project-card-media">
               <img
                 alt="Official Renfield: Bring Your Own Blood artwork with its cast and Dracula."
@@ -232,7 +241,7 @@
             </div>
           </article>
 
-          <article class="project-card project-card-sage">
+          <article class="project-card project-card-bluegray">
             <div class="project-card-media">
               <img
                 alt="Official WrestleQuest pixel artwork showing wrestlers against a city backdrop."
@@ -259,7 +268,7 @@
             </div>
           </article>
 
-          <article class="project-card project-card-forest">
+          <article class="project-card project-card-blau">
             <div class="project-card-media project-card-mosaic">
               <img
                 alt="Wild Falls 2 game screen."
@@ -297,9 +306,12 @@
               <div class="project-card-body">
                 <h3>Slot Game Portfolio</h3>
                 <p>
-                  Managed production for live titles with over 50 contributors 
-                  across design, engineering, art, marketing, and certification teams.
-                  <hr>
+                  Managed production for live titles with over 50 contributors
+                  across design, engineering, art, marketing, and certification
+                  teams.
+                </p>
+                <hr class="project-card-divider" />
+                <p>
                   Games: Wild Falls 2 · Game of Gladiators: Uprising · Viking
                   Runecraft: Apocalypse · Merlin: Journey of Flame.
                 </p>
@@ -334,32 +346,32 @@
             </div>
           </article>
 
-          <article class="project-card project-card-copper">
-            <div class="project-card-media">
-              <img
-                alt="Abstract forest-green and copper system of connected delivery pathways and data workstreams."
-                height="941"
-                loading="lazy"
-                src="./assets/work/enterprise-data-ai-delivery.webp"
-                style="object-position: center"
-                width="1672"
-              />
-            </div>
-            <div class="project-card-content">
-              <div class="project-card-top">
-                <span>Enterprise delivery</span><span>Data & AI</span>
-              </div>
-              <div class="project-card-body">
-                <h3>Enterprise Data & AI Delivery</h3>
-                <p>
-                  PMO playbooks, delivery cadences, risk visibility, governance
-                  gates, and project controls across enterprise analytics
-                  engagements.
-                </p>
-              </div>
-            </div>
-          </article>
         </div>
+
+        <section class="beyond-games" aria-labelledby="beyond-games-heading">
+          <div class="beyond-games-media">
+            <img
+              alt="Abstract system of connected delivery pathways and data workstreams."
+              height="941"
+              loading="lazy"
+              src="./assets/work/enterprise-data-ai-delivery.webp"
+              width="1672"
+            />
+          </div>
+          <div class="beyond-games-copy">
+            <p class="eyebrow">Beyond games</p>
+            <div class="beyond-games-meta">
+              <span>Enterprise delivery</span>
+              <span>Data & AI</span>
+            </div>
+            <h3 id="beyond-games-heading">Enterprise Data & AI Delivery</h3>
+            <p>
+              The same delivery discipline applied to enterprise analytics:
+              PMO playbooks, clear cadences, risk visibility, governance gates,
+              and project controls for technically complex engagements.
+            </p>
+          </div>
+        </section>
       </section>
 
       <section class="approach-section" id="approach">
@@ -408,43 +420,6 @@
               Turn feedback, decisions, and retrospectives into better
               forecasts, stronger next cycles, and documentation that earns its
               keep.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="value-section">
-        <div class="value-statement">
-          <p class="eyebrow">What I bring</p>
-          <h2>
-            The bridge between<br />
-            <em>creative ambition</em><br />
-            and operational reality.
-          </h2>
-        </div>
-        <div class="value-pillars">
-          <article>
-            <span>01</span>
-            <h3>Creative fluency</h3>
-            <p>
-              Working knowledge of art, design, engineering, and quality
-              dependencies.
-            </p>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>Delivery control</h3>
-            <p>
-              Practical command of milestones, capacity, scope, risk, and
-              stakeholder decisions.
-            </p>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>Operational leverage</h3>
-            <p>
-              Cadences and systems that make delivery easier to understand,
-              repeat, and improve.
             </p>
           </article>
         </div>
